@@ -1,2 +1,2 @@
 Welcome to the install-plone wiki!
-see [there]
+see [there](there)
